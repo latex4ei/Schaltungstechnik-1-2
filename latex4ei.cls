@@ -9,7 +9,7 @@
 \ProvidesClass{latex4ei}[2014/03/16 Formelsammlungsvorlage von LaTeX4EI]
 
 % Dokumentklasse (Schriftgröße 6, DIN A4, Artikel)
-\LoadClass[6pt,a4paper,landscape]{scrartcl}
+\LoadClass[fontsize=6pt,a4paper,landscape]{scrartcl}
 
 	% Pakete laden
 	\RequirePackage[utf8]{inputenc}		% Zeichenkodierung: UTF-8 (für Umlaute)
